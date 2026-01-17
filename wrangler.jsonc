@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "dl",
+  "name": "stream-proxy-worker",
   "main": "src/index.ts",
   "compatibility_date": "2026-01-17",
   "compatibility_flags": [
